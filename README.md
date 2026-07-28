@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Fabricio 👋
 
-<!--
-**fabriciosilvavilasboas-cpu/fabriciosilvavilasboas-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Engenharia de Software
+💻 Aprendendo Java, focado em back-end
+🎯 Objetivo: atuar como desenvolvedor back-end
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias que estou estudando
+- Java
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projetos em destaque
+- [Calculadora em Java](https://github.com/fabriciosilvavilasboas-cpu/calculadora-java)
+- [Sistema Bancário em Java](https://github.com/fabriciosilvavilasboas-cpu/sistema-bancario-java)
+
+## 📫 Contato
+- Email: fabriciosilvavilasboas@gmail.com
