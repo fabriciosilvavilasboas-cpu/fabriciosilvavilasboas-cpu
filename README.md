@@ -4,9 +4,10 @@
 💻 Aprendendo Java, focado em back-end
 🎯 Objetivo: atuar como desenvolvedor back-end
 
-## 🛠️ Tecnologias que estou estudando
+## 🛠️ Tecnologias e habilidades que estou desenvolvendo
 - Java
 - Git & GitHub
+- Inglês técnico
 
 ## 📌 Projetos em destaque
 - [Calculadora em Java](https://github.com/fabriciosilvavilasboas-cpu/calculadora-java)
