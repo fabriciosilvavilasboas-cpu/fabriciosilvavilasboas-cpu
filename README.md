@@ -1,4 +1,4 @@
-# Olá, eu sou o Fabricio 👋
+# Olá, eu sou o Fabrício 👋
 
 🎓 Estudante de Engenharia de Software
 💻 Aprendendo Java, focado em back-end
