@@ -1,7 +1,9 @@
 # Olá, eu sou o Fabrício 👋
 
 🎓 Estudante de Engenharia de Software
+
 💻 Aprendendo Java, focado em back-end
+
 🎯 Objetivo: atuar como desenvolvedor back-end
 
 ## 🛠️ Tecnologias e habilidades que estou desenvolvendo
